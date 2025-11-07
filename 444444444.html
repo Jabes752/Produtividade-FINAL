@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Spotify IA - 15 músicas</title>
+  <style>
+    body {
+      background: #121212;
+      color: #fff;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    header {
+      background: #1db954;
+      padding: 1rem;
+      text-align: center;
+    }
+    .musicas-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin: 2rem;
+    }
+    /* 'display: flex' faz com que os elementos dentro do container fiquem lado a lado em linhas ou colunas automaticamente, facilitando alinhamento e responsividade. */
+    .musica-card {
+      background: #282828;
+      border-radius: 24px;
+      box-shadow: 0 4px 20px rgba(30,30,30,0.5);
+      padding: 1.5rem;
+      max-width: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: box-shadow 0.3s;
+    }
+    .musica-card:hover {
+      box-shadow: 0 8px 40px #1db95480;
+    }
+    .musica-card img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+    .musica-card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      color: #1db954;
+      text-align: center;
+    }
+    .musica-card p {
+      font-size: 0.95rem;
+      color: #e0e0e0;
+      text-align: center;
+      margin: 0 0 0.5rem 0;
+    }
+    .musica-card audio {
+      width: 100%;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #282828;
+      color: #1db954;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 680px) {
+      .musicas-container {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+      }
+      .musica-card {
+        max-width: 96vw;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mini Spotify IA</h1>
+    <p>15 músicas royalty-free e famosas simuladas</p>
+  </header>
+  <!-- <section> agrupa os cartões de músicas como blocos de conteúdo relacionado semântico. -->
+  <main>
+    <section class="musicas-container">
+      <!-- Card 1 - Simulando brasileira famosa (Créditos restritos) -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=500&q=80" alt="Capa Garota de Ipanema">
+        <h2>Garota de Ipanema (Cover)</h2>
+        <p>Cover instrumental - Bossa Nova</p>
+        <audio controls>
+          <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Musicians/Bossa_Nova_Cover/Garota_de_Ipanema/Bossa_Nova_GDI.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 2 - Simulando estrangeira famosa (Cover) -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=500&q=80" alt="Capa Imagine">
+        <h2>Imagine (Cover Piano)</h2>
+        <p>Cover instrumental de John Lennon</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 3 - Famosa simulada -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1470229538611-16ba8c7ffbd7?auto=format&fit=crop&w=500&q=80" alt="Capa Asa Branca">
+        <h2>Asa Branca (Cover)</h2>
+        <p>Cover instrumental - Luiz Gonzaga</p>
+        <audio controls>
+          <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Musicians/Forro_Instrumental/Asa_Branca/Forro_AB.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 4 - Royalty-free popular -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=80" alt="Capa Despacito">
+        <h2>Despacito (Latin Cover)</h2>
+        <p>Cover instrumental latino</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 5 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1429969679945-0cbe2fe98a74?auto=format&fit=crop&w=500&q=80" alt="Capa Upbeat Party">
+        <h2>Upbeat Party</h2>
+        <p>Royalty-Free Pop - SoundHelix</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 6 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=500&q=80" alt="Capa Tropical Vibes">
+        <h2>Tropical Vibes</h2>
+        <p>Electronic - SoundHelix</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 7 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1470229538611-16ba8c7ffbd7?auto=format&fit=crop&w=500&q=80" alt="Capa Good Energy">
+        <h2>Good Energy</h2>
+        <p>Pop Instrumental - FMA</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 8 - Famosa simulada -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=500&q=80" alt="Capa Aquarela do Brasil">
+        <h2>Aquarela do Brasil (Cover)</h2>
+        <p>Cover Instrumental - Ary Barroso</p>
+        <audio controls>
+          <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Musicians/Choro_Chill/Brasil/Choro_Brasil.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 9 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1429969679945-0cbe2fe98a74?auto=format&fit=crop&w=500&q=80" alt="Capa Night Drive">
+        <h2>Night Drive</h2>
+        <p>Electronic - SoundHelix</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 10 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=80" alt="Capa Country Lane">
+        <h2>Country Lane</h2>
+        <p>Country Instrumental - FMA</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 11 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=500&q=80" alt="Capa Jazz Flow">
+        <h2>Jazz Flow</h2>
+        <p>Jazz Instrumental - SoundHelix</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 12 - Famosa simulada -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1470229538611-16ba8c7ffbd7?auto=format&fit=crop&w=500&q=80" alt="Capa Billie Jean">
+        <h2>Billie Jean (Instrumental Cover)</h2>
+        <p>Michael Jackson Cover</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 13 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1429969679945-0cbe2fe98a74?auto=format&fit=crop&w=500&q=80" alt="Capa Indie Dream">
+        <h2>Indie Dream</h2>
+        <p>Indie Instrumental - SoundHelix</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 14 - Famosa simulada -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=500&q=80" alt="Capa Ai Se Eu Te Pego">
+        <h2>Ai Se Eu Te Pego (Cover Party)</h2>
+        <p>Cover Instrumental Festa</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Card 15 - Royalty-Free -->
+      <div class="musica-card">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=80" alt="Capa Electronica Chill">
+        <h2>Electronica Chill</h2>
+        <p>Royalty-Free - SoundHelix</p>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Site feito com IA • Músicas royalty-free/covers (sem copyright) • Simulação para portfólio</p>
+  </footer>
+</body>
+</html>
